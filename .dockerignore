@@ -1,0 +1,10 @@
+**
+!requirements-web.txt
+!src/
+!src/*.py
+!web/
+!web/*
+!reports/
+!reports/*.json
+!examples/
+!examples/*.csv

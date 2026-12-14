@@ -1,0 +1,20 @@
+{
+  "keys": {
+    "pairs": 415,
+    "hits": 292,
+    "truth": 376,
+    "recall": 0.776595744680851
+  },
+  "tfidf": {
+    "pairs": 1275,
+    "hits": 337,
+    "truth": 376,
+    "recall": 0.8962765957446809
+  },
+  "embedding": {
+    "pairs": 1282,
+    "hits": 336,
+    "truth": 376,
+    "recall": 0.8936170212765957
+  }
+}

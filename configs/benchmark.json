@@ -1,0 +1,15 @@
+{
+  "data": "work/fixture",
+  "run": "work/benchmark",
+  "block_limit": 120,
+  "neighbors": 5,
+  "retrieval": "tfidf",
+  "batch_size": 25000,
+  "training_limit": 600000,
+  "threads": 3,
+  "memory": "3GB",
+  "seed": 42,
+  "models": ["xgboost", "lightgbm", "catboost"],
+  "unique_owner": true,
+  "track": true
+}

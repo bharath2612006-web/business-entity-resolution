@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.env
+*.pyc
+work/
+output/
+models/
+*.log
+.DS_Store
+data/
+catboost_info/
+mlruns/
+*.db
+.ruff_cache/

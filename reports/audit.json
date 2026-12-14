@@ -1,0 +1,54 @@
+{
+  "training": {
+    "entities": 2206821,
+    "matched": 2083574,
+    "pairs": 7638365,
+    "max": 11,
+    "above11": 0,
+    "conflicts": 0,
+    "owners": 1,
+    "affected": 0
+  },
+  "submission": {
+    "entities": 1732544,
+    "matched": 866436,
+    "pairs": 1704278,
+    "max": 129,
+    "above11": 8685,
+    "conflicts": 61601,
+    "owners": 166,
+    "affected": 413274
+  },
+  "thresholds": [
+    {
+      "threshold": 0.2,
+      "original": 1704278,
+      "unique": 1352605,
+      "entities": 845552
+    },
+    {
+      "threshold": 0.5,
+      "original": 1478781,
+      "unique": 1258204,
+      "entities": 803048
+    },
+    {
+      "threshold": 0.7,
+      "original": 1364235,
+      "unique": 1200008,
+      "entities": 776665
+    },
+    {
+      "threshold": 0.9,
+      "original": 1156332,
+      "unique": 1065738,
+      "entities": 709411
+    },
+    {
+      "threshold": 0.95,
+      "original": 1018187,
+      "unique": 961456,
+      "entities": 657035
+    }
+  ]
+}

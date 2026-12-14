@@ -1,0 +1,9 @@
+services:
+  pairwise:
+    build: .
+    ports:
+      - "127.0.0.1:8766:8765"
+    volumes:
+      - review:/app/work
+volumes:
+  review:
